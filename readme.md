@@ -1,5 +1,5 @@
 Nicotine External Loader
-<p align="center"> <img src="https://img.shields.io/badge/platform-Windows-0ea5e9?style=for-the-badge&logo=windows&logoColor=white" alt="Platform"> <img src="https://img.shields.io/badge/type-External-8b5cf6?style=for-the-badge" alt="Type"> <img src="https://img.shields.io/badge/status-active-22c55e?style=for-the-badge" alt="Status"> <img src="https://img.shields.io/badge/license-MIT-64748b?style=for-the-badge" alt="License"> </p><p align="center"> <b>A standalone external loader for Roblox.</b><br> <sub>Runs alongside the client. No injection. No DLL.</sub> </p>
+<p align="center"> <img src="https://img.shields.io/badge/platform-Windows-0ea5e9?style=for-the-badge&logo=windows&logoColor=white" alt="Platform"> <img src="https://img.shields.io/badge/type-External-8b5cf6?style=for-the-badge" alt="Type"> <img src="https://img.shields.io/badge/status-active-22c55e?style=for-the-badge" alt="Status"> <img src="https://img.shields.io/badge/license-MIT-64748b?style=for-the-badge" alt="License"> </p><p align="center"> <b>A standalone external loader for Roblox.</b><br> <sub>Runs alongside the client. No injection. No DLL.</sub> </p><p align="center"> <a href="https://github.com/Cleann444/Nicotine-External-Loader/releases/download/v1/NicotineExternal.exe"> <img src="https://img.shields.io/badge/⬇_Download-NicotineExternal.exe-22c55e?style=for-the-badge&logo=windows&logoColor=white" alt="Download NicotineExternal.exe"> </a> </p>
 What is this?
 Nicotine is an external loader for Roblox — meaning it operates entirely outside of the game process from a separate executable.
 
@@ -21,5 +21,3 @@ Windows 10 / 11 (64-bit)
 .NET Runtime (if applicable — edit this)
 
 Roblox client installed
-
-Administrator privileges (if required — edit this)
